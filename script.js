@@ -85,7 +85,7 @@ document.addEventListener('DOMContentLoaded', () => {
 // Add active state to navigation based on scroll position
 window.addEventListener('scroll', () => {
     const sections = document.querySelectorAll('section');
-    const navLinks = document.querySelectorAll('.nav-link');
+    const scrollNavLinks = document.querySelectorAll('.nav-link');
     
     let current = '';
     sections.forEach(section => {
@@ -96,7 +96,7 @@ window.addEventListener('scroll', () => {
         }
     });
     
-    navLinks.forEach(link => {
+    scrollNavLinks.forEach(link => {
         link.classList.remove('active');
         if (link.getAttribute('href').substring(1) === current) {
             link.classList.add('active');
